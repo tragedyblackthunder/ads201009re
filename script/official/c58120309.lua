@@ -40,6 +40,8 @@ function s.activate(e,tp,eg,ep,ev,re,r,rp)
 		Duel.Hint(HINT_SELECTMSG,tp,HINTMSG_SPSUMMON)
 		local sc=sg:Select(tp,1,1,nil)
 		Duel.BreakEffect()
-		Duel.SpecialSummon(sc,0,tp,tp,false,false,POS_FACEUP)
+		if Duel.SpecialSummon(sc,SUMMON_TYPE_SYNCHRO,tp,tp,false,false,POS_FACEUP)>0 then
+	sc:GetFirst():CompleteProcedure()
+end
 	end
 end

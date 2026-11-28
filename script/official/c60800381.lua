@@ -1,4 +1,3 @@
---ジャンク・ウォリアー
 --Junk Warrior
 local s,id=GetID()
 function s.initial_effect(c)
@@ -26,7 +25,7 @@ function s.con(e,tp,eg,ep,ev,re,r,rp)
 end
 function s.op(e,tp,eg,ep,ev,re,r,rp)
 	local c=e:GetHandler()
-	local g=Duel.GetMatchingGroup(aux.FaceupFilter(Card.IsLevelBelow,2),tp,LOCATION_MZONE,0,nil)
+	local g=c:GetMaterial():Filter(Card.IsLevelBelow,nil,2)
 	if #g>0 and c:IsFaceup() and c:IsRelateToEffect(e) then
 		local atk=g:GetSum(Card.GetAttack)
 		local e1=Effect.CreateEffect(c)

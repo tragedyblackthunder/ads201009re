@@ -193,3 +193,6 @@
 [2026-04-23 15:14:20] [繧ｹ繧ｯ繝ｪ繝励ヨ繧ｨ繝ｩ繝ｼ]: [string "c44508094.lua"]:17: Parameter 2 should be "Function" but is "nil".
 [2026-06-14 22:13:32] Warning occurred in repo https://github.com/ProjectIgnis/LFLists: failed to connect to github.com: 
 [2026-06-14 22:13:32] Warning occurred in repo https://github.com/ProjectIgnis/Puzzles: failed to connect to github.com: 
+[2026-07-25 16:30:31] Warning occurred in repo https://github.com/ProjectIgnis/Puzzles: failed to resolve address for github.com: そのようなホストは不明です。 
+[2026-07-25 16:30:31] Warning occurred in repo https://github.com/ProjectIgnis/LFLists: failed to resolve address for github.com: そのようなホストは不明です。 
+[2026-07-25 16:31:27] Warning occurred in repo https://github.com/ProjectIgnis/LFLists: failed to resolve address for github.com: そのようなホストは不明です。 
